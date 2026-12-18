@@ -1,29 +1,71 @@
-# Keamanan Cloud Computing di Era Industri 4.0 (SLR)
+<div align="center">
+  <!-- Custom Animated SVG Banner -->
+  <img src="./assets/banner.svg" alt="Angger Banner" width="100%" />
 
-Repositori ini berisi paket materi lengkap untuk keperluan cerita kelompok, presentasi PowerPoint, dan pemaparan/diskusi tanya jawab yang diekstrak dan dikembangkan dari artikel ilmiah:
+  <br /><br />
 
-* **Judul:** *Keamanan Cloud Computing di Era Industri 4.0: Systematic Literature Review*
-* **Penulis:** Syarifah Aflia Alkadrie & Fitroh (Program Studi Sistem Informasi, UIN Syarif Hidayatullah Jakarta)
-* **Publikasi:** *KONSTELASI: Konvergensi Teknologi dan Sistem Informasi*, Vol. 4 No. 2, Desember 2024, hlm. 1–15
+  <!-- Typing Text Animation -->
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Fullstack+Web+Developer+(Laravel+%26+Next.js);Big+Data+%26+PySpark+Enthusiast;Clean+Code+%C2%B7+Scalable+Systems"
+      alt="Typing SVG"
+    />
+  </a>
+</div>
 
-## Struktur Folder
+<br />
 
-1. **`01-sesi-cerita/`**
-   * `naskah-cerita-lengkap.md` — Naskah cerita santai berdurasi 2–3 menit (lengkap dengan *cue* intonasi, analogi, dan versi perluasan 5 menit untuk diskusi mendalam).
-2. **`02-sesi-ppt/`**
-   * `Keamanan_Cloud_Industri_4_0.pptx` — Dek presentasi 11 slide (termasuk sampul, grafik data PRISMA, perbandingan, tabel tantangan, kesimpulan, dan referensi).
-   * `panduan-presentasi-slide.md` — Panduan rinci per slide (fokus visual, poin kunci, dan catatan pembicara).
-3. **`03-sesi-pemaparan-dan-qa/`**
-   * `ringkasan-eksekutif.md` — Pemaparan terstruktur lengkap mencakup latar belakang, metodologi PRISMA & PICOC, analisis bibliometrik VOSviewer, serta temuan RQ1–RQ4.
-   * `bank-tanya-jawab-qa.md` — Daftar pertanyaan yang sering muncul dari kelompok lain beserta jawaban singkat dan penjelasan detailnya.
-   * `glosarium-istilah.md` — Daftar istilah teknis utama yang muncul di dalam jurnal.
+### About Me
 
-## Cara Upload ke GitHub (`ANGGER4`)
+- Fullstack Web Developer working across **Laravel**, **Next.js**, and modern TypeScript ecosystems.
+- Exploring and building **Big Data** & data processing workflows using **Hadoop**, **PySpark**, and **Pandas**.
+- Focused on clean architecture, maintainable code, and reliable performance.
 
-Ekstrak arsip ini, lalu unggah isi foldernya ke repositori GitHub Anda melalui web (*Add file → Upload files*) atau melalui Git lokal:
+---
 
-```bash
-git add .
-git commit -m "Tambah materi keamanan cloud computing Industri 4.0"
-git push origin main
-```
+### Tech Stack
+
+**Web & Backend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,php,nextjs,react,ts,js,nodejs,tailwind,mysql,postgres,docker,git,linux&perline=13" alt="Web Tech Stack" />
+</p>
+
+**Big Data & Data Engineering**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Apache%20Hadoop-161B22?style=for-the-badge&logo=apachehadoop&logoColor=66CCFF" alt="Apache Hadoop" />
+  <img src="https://img.shields.io/badge/PySpark-161B22?style=for-the-badge&logo=apachespark&logoColor=E25A1C" alt="PySpark" />
+  <img src="https://img.shields.io/badge/Pandas-161B22?style=for-the-badge&logo=pandas&logoColor=150458" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=013243" alt="NumPy" />
+</p>
+
+---
+
+### GitHub Stats
+
+<div align="center">
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=ANGGER4&show_icons=true&hide_border=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=8B949E"
+    alt="ANGGER4 GitHub Stats"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ANGGER4&layout=compact&hide_border=true&theme=transparent&title_color=38BDF8&text_color=8B949E"
+    alt="ANGGER4 Top Languages"
+  />
+</div>
+
+---
+
+### Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ANGGER4/ANGGER4/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ANGGER4/ANGGER4/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ANGGER4/ANGGER4/output/github-snake.svg" />
+  </picture>
+</div>
